@@ -32,13 +32,13 @@ const HeroSection = () => {
             </div>
             
             <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-              Mission-Critical Verification for {" "}
+              FPGA Design & Verification  {" "}
               <span className="gradient-text"> <br />
-              Safety-Certified Aerospace Systems</span>
+              for Aerospace and Defense Systems</span>
             </h1>
             
             <p className="text-xl md:text-2xl text-muted-foreground mb-8 max-w-3xl mx-auto leading-relaxed">
-              Trusted Systems Engineering Partners for the World's Most Demanding Aerospace Programs
+              Teamup Tech provides expert FPGA engineers and turnkey solutions for mission-critical avionics, defense electronics, and space systems.
             </p>
             
           </div>
